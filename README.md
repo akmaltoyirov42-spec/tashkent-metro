@@ -31,22 +31,6 @@ Data: generated from real Tashkent metro facts (official ridership ~250-300k/day
 
 ---
 
-## Charts
-
-| Daily ridership + rolling avg | Station ranking |
-|---|---|
-| ![daily](output/1_daily_ridership.png) | ![stations](output/2_station_ranking.png) |
-
-| Weekday pattern | Line comparison |
-|---|---|
-| ![weekday](output/3_weekday_pattern.png) | ![lines](output/4_line_comparison.png) |
-
-| Monthly heatmap |
-|---|
-| ![heatmap](output/5_monthly_heatmap.png) |
-
----
-
 ## Run it
 
 ```bash
