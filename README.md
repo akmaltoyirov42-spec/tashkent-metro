@@ -61,6 +61,10 @@ python analysis.py
 
 ---
 
-## Stack
+## what's next
+
+want to forecast ridership per station with a time-series model (prophet or SARIMA) — would help spot stations getting busier over time. also curious if i can detect anomalies automatically (covid drop, planned closures) instead of just eyeballing the chart.
+
+---
 
 pandas, numpy, matplotlib, seaborn
